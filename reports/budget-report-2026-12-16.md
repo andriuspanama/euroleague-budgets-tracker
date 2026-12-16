@@ -1,6 +1,6 @@
-# Biudžetų ataskaita – 2026-12-16 01:42 UTC
+# Biudžetų ataskaita – 2026-12-16 16:27 UTC
 
-**Sugeneruota:** 2026-12-16 01:42 UTC
+**Sugeneruota:** 2026-12-16 16:27 UTC
 
 ---
 
@@ -13,7 +13,7 @@
   - Panathinaikos currently tops early figures with an estimated €34 million net player payroll, but the report will be continuously updated as new official figures and information from BasketNews sources become available
   - The 2026-27 EuroLeague season is underway, and with it comes the eternal question: Who is spending what
   - Budgets last updated: December 10, 2026
-  - Here is the first wave of budget and payroll figures for the 2026-27 season
+  - Put a little support under our digital tree 5,00 €/month Support us & enjoy ad-free experience Throughout the season, we'll update this report with official club figures and information from BasketNews sources to build a clearer picture of the league's financial landscape
 
 ### EuroLeague budgets: Panathinaikos leads with €34M net payroll - Sportando
 - Šaltinis: https://sportando.basketball/en/euroleague-budgets-panathinaikos-leads-with-e34m-net-payroll/
